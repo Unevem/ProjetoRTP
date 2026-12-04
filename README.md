@@ -1,5 +1,6 @@
 # Representação Temática Proporcional (RTP)
 
+[![Apoie no e-Cidadania](https://img.shields.io/badge/e--Cidadania-Apoie_no_Senado-009c3b)](https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=265094)
 [![Testes do Simulador](https://github.com/Unevem/ProjetoRTP/actions/workflows/tests.yml/badge.svg)](https://github.com/Unevem/ProjetoRTP/actions/workflows/tests.yml)
 [![Leitura Online](https://img.shields.io/badge/Leitura_Online-GitBook-blue)](https://unevem.gitbook.io/unevem-docs/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24522770-007ec6)](https://doi.org/10.5281/zenodo.24522770)
@@ -7,7 +8,7 @@
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B_stdlib_only-3776AB)](simulador/README.md)
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-CC_BY_4.0_%2F_MIT-green)](LICENSE)
 
-**Autor:** Gustavo Elorza Rolim | **Leitura Online (GitBook):** [unevem.gitbook.io/unevem-docs](https://unevem.gitbook.io/unevem-docs/) | **Debates:** [Discussions](https://github.com/Unevem/ProjetoRTP/discussions) | **Licença:** [CC BY 4.0 / MIT](LICENSE) | **Citação:** [CITATION.cff](CITATION.cff)
+**Autor:** Gustavo Elorza Rolim | **Senado (e-Cidadania):** [Apoiar Ideia Legislativa #265094](https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=265094) | **Leitura Online (GitBook):** [unevem.gitbook.io/unevem-docs](https://unevem.gitbook.io/unevem-docs/) | **Debates:** [Discussions](https://github.com/Unevem/ProjetoRTP/discussions) | **Licença:** [CC BY 4.0 / MIT](LICENSE) | **Citação:** [CITATION.cff](CITATION.cff)
 
 ![Representação Temática Proporcional - Hemiciclo da Câmara por Temas (513 cadeiras)](docs/assets/social_preview_rtp.png)
 
@@ -119,5 +120,5 @@ Gostaria muito de disponibilizar um **site simples e interativo** (hospedado gra
 
 ### 4. Comunicação, Vídeos Explicativos e Divulgação
 - Gravar vídeos curtos (YouTube, Reels, TikTok), escrever threads explicativas ou criar infográficos comparando Lista Aberta, Distrital Misto e RTP de forma honesta e acessível.
-- Preparar e divulgar resumos para consulta pública (como o portal **e-Cidadania** do Senado Federal).
+- Preparar e divulgar resumos para a consulta pública oficial no portal **e-Cidadania** do Senado Federal: [Apoiar Ideia Legislativa #265094](https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=265094).
 - Montamos um **roteiro com os pontos recomendados** para quem quiser gravar um vídeo ou explicar a proposta sem se perder na matemática: veja [contribuicoes/ajuda-comunicacao/ROTEIRO_VIDEOS_E_DIVULGACAO.md](contribuicoes/ajuda-comunicacao/ROTEIRO_VIDEOS_E_DIVULGACAO.md).

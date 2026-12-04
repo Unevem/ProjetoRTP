@@ -43,5 +43,7 @@ Deixe os casos de borda para quem quiser ler o [Estudo Técnico](../../docs/ESTU
 
 ## 7. Chamada final (Call to Action)
 Convide o público a participar do debate de forma construtiva:
-- Link para o repositório no GitHub (ou página do GitBook / e-Cidadania).
+- Link oficial para apoiar no Senado (e-Cidadania): https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=265094
+- Link para leitura formatada (GitBook): https://unevem.gitbook.io/unevem-docs/
+- Link para o repositório completo (GitHub): https://github.com/Unevem/ProjetoRTP
 - Pergunta aberta para os comentários: *"Se você pudesse escolher os temas que teriam mais deputados na próxima eleição, quais dois você escolheria?"* ou *"Você prefere o sistema atual, o Voto Distrital Misto ou esse modelo por temas?"*.

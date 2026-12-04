@@ -40,8 +40,8 @@ No cenário-base (3 temas de missão ativos), a Câmara estrutura-se em **12 col
 | Bloco | Colunas | Cadeiras | Regra de tamanho | Ref. |
 |---|---|---|---|---|
 | **1. Estado (Generalistas)** | 3 | **180 fixas** (60 cada) | Fixo: 60 é piso e teto ao mesmo tempo. O voto define *quem* entra e *de qual UF*, não *quantos*. | D-08 |
-| **2. Permanentes (Especialistas)** | 6 | 333 − Bloco 3 | Proporcional aos votos nacionais após definido $H_3$, com **piso protetor de 20** por coluna permanente. | D-08, D-09 |
-| **3. Missão (Plano de Governo)** | **3 a 6 ativas** | 0 a $\le 91$ | Proporcional aos votos, **sem piso (piso 0)**, com teto por UF de 20% ($\tau_e = \lfloor 0{,}20 \cdot s_e \rfloor$) que **encolhe conforme os votos de protesto na Tela 1** ($u_e = [\![\tau_e \cdot a_e]\!]$). | D-13, D-15, D-17, RT-01, RT-02 |
+| **2. Permanentes (Especialistas)** | 6 | 333 − Bloco 3 | Proporcional aos votos nacionais após definido $$H_3$$, com **piso protetor de 20** por coluna permanente. | D-08, D-09 |
+| **3. Missão (Plano de Governo)** | **3 a 6 ativas** | 0 a $$\le 91$$ | Proporcional aos votos, **sem piso (piso 0)**, com teto por UF de 20% ($$\tau_e = \lfloor 0{,}20 \cdot s_e \rfloor$$) que **encolhe conforme os votos de protesto na Tela 1** ($$u_e = [\![\tau_e \cdot a_e]\!]$$). | D-13, D-15, D-17, RT-01, RT-02 |
 
 ### 2.1 Bloco 1 — Colunas de Estado (Tríade Generalista)
 1. Economia, Finanças e Orçamento
@@ -60,7 +60,7 @@ No cenário-base (3 temas de missão ativos), a Câmara estrutura-se em **12 col
 
 > **Decisão consolidada sobre a Coluna 8 (`D-07` / `RT-15` / `Q-12`):** considerou-se explicitamente desmembrar Agropecuária e Meio Ambiente em duas colunas permanentes autônomas (elevando o Bloco 2 para 7 colunas), hipótese apontada pelo Red Team para aliviar a disputa de legendas ambientalistas na mesma célula. Optou-se, porém, por **manter a Coluna 8 unificada (6 colunas permanentes)** por três motivos: (1) **deliberação sustentável integrada**, evitando uma guerra paralisante de vetos setoriais entre duas comissões antagônicas e forçando a construção de conciliações produtivas e ambientais no mesmo colegiado; (2) **preservação das magnitudes por célula**, pois uma 7ª permanente elevaria o piso mínimo fixo do Bloco 2 de 120 para 140 cadeiras, comprimindo a proporcionalidade; e (3) **flexibilidade programática**, uma vez que agendas climáticas e de transição ecológica urgentes podem ser ativadas temporariamente via Bloco 3 de Missão. O aprofundamento comparado de modelos estrangeiros e impactos partidários será desenvolvido no Estudo Técnico.
 
-**Piso protetor de 20:** é exclusivamente uma **rede de proteção interna do Bloco 2** (D-09). Após definir o tamanho global do Bloco 3 ($H_3$) e o saldo do Bloco 2 ($H_2 = 333 - H_3$), repartem-se separadamente $H_3$ entre as colunas de missão ativas e $H_2$ entre as 6 colunas permanentes pelo método de Sainte-Laguë; na repartição interna do Bloco 2, a coluna permanente que ficar abaixo de 20 sobe para 20 e apenas as demais colunas permanentes se reajustam, garantindo quórum funcional mesmo para temas minoritários.
+**Piso protetor de 20:** é exclusivamente uma **rede de proteção interna do Bloco 2** (D-09). Após definir o tamanho global do Bloco 3 ($$H_3$$) e o saldo do Bloco 2 ($$H_2 = 333 - H_3$$), repartem-se separadamente $$H_3$$ entre as colunas de missão ativas e $$H_2$$ entre as 6 colunas permanentes pelo método de Sainte-Laguë; na repartição interna do Bloco 2, a coluna permanente que ficar abaixo de 20 sobe para 20 e apenas as demais colunas permanentes se reajustam, garantindo quórum funcional mesmo para temas minoritários.
 
 ### 2.3 Bloco 3 — Colunas de Missão Presidencial
 - **Catálogo oficial:** rol fixo de 10 a 15 temas estratégicos aprovado pelo Congresso Nacional em Lei Complementar (D-01). Exemplos ilustrativos: Transição Energética; Inteligência Artificial e Soberania Digital; Reindustrialização e Malha Ferroviária; Segurança de Fronteiras e Cibersegurança.
@@ -68,8 +68,8 @@ No cenário-base (3 temas de missão ativos), a Câmara estrutura-se em **12 col
   - *Regra descartada:* fica expressamente descartado o descarte sumário de votos dados em temas de um finalista derrotado, para evitar violação da soberania do sufrágio por fato externo e insegurança jurídica sobre a elegibilidade de candidatos (RT-02).
   - *Efeito institucional:* a bancada de missão passa a refletir proporcionalmente a força eleitoral de ambas as agendas finalistas (governo e oposição), diluindo riscos de concentração palaciana e dissolvendo a objeção de uma "guarda pretoriana" exclusiva do Presidente (RT-18).
 - **Ausência de reserva automática:** o Executivo não reserva cadeiras; escolhe temas de um cardápio legislativo e quem preenche as vagas (ou as deixa em zero) é exclusivamente o voto popular.
-- **Teto estadual e arredondamento corrigido (D-13 / RT-01):** o teto nominal por UF é $\tau_e = \lfloor 0{,}20 \cdot s_e \rfloor$, somando **91 cadeiras** em nível nacional (~17,7% da Câmara). O teto efetivo após o escrutínio é obtido pelo **arredondamento de Sainte-Laguë** ($u_e = [\![\tau_e \cdot a_e]\!]$, onde frações $\ge 0{,}5$ sobem), evitando que um único voto em branco zere o teto das 12 UFs com $\tau_e = 1$: nessas UFs (8 ou 9 deputados), mantém-se 1 cadeira de missão desde que os votos válidos na Tela 1 atinjam pelo menos 50% (RT-01).
-- **Encolhimento por protesto deliberado (D-15 / RT-04 / RT-14):** no fluxo de 2 telas do Voto 4, os votos em branco ou nulos na **Tela 1** (escolha do tema) são votos de protesto e reduzem a taxa $a_e$, encolhendo $u_e$ em benefício das colunas permanentes do próprio Estado. O protesto organizado contra a agenda de missão é assumido como **trade-off deliberado e freio federativo legítimo (RT-14)**, criando incentivo direto para campanhas presidenciais interiorizadas em todos os Estados.
+- **Teto estadual e arredondamento corrigido (D-13 / RT-01):** o teto nominal por UF é $$\tau_e = \lfloor 0{,}20 \cdot s_e \rfloor$$, somando **91 cadeiras** em nível nacional (~17,7% da Câmara). O teto efetivo após o escrutínio é obtido pelo **arredondamento de Sainte-Laguë** ($$u_e = [\![\tau_e \cdot a_e]\!]$$, onde frações $$\ge 0{,}5$$ sobem), evitando que um único voto em branco zere o teto das 12 UFs com $$\tau_e = 1$$: nessas UFs (8 ou 9 deputados), mantém-se 1 cadeira de missão desde que os votos válidos na Tela 1 atinjam pelo menos 50% (RT-01).
+- **Encolhimento por protesto deliberado (D-15 / RT-04 / RT-14):** no fluxo de 2 telas do Voto 4, os votos em branco ou nulos na **Tela 1** (escolha do tema) são votos de protesto e reduzem a taxa $$a_e$$, encolhendo $$u_e$$ em benefício das colunas permanentes do próprio Estado. O protesto organizado contra a agenda de missão é assumido como **trade-off deliberado e freio federativo legítimo (RT-14)**, criando incentivo direto para campanhas presidenciais interiorizadas em todos os Estados.
 
 ---
 
@@ -78,7 +78,7 @@ No cenário-base (3 temas de missão ativos), a Câmara estrutura-se em **12 col
 ### 3.1 Data fixa do pleito legislativo (D-02, D-14, RT-17)
 - **1º turno:** eleições para Presidente da República, Governadores, Senadores e Deputados Estaduais/Distritais, conforme o calendário constitucional vigente.
 - **Data fixa do 2º turno (em todo ciclo):** realização incondicional da eleição para a Câmara dos Deputados, **mesmo que o Presidente da República tenha sido eleito no 1º turno**, ocorrendo em conjunto com o 2º turno presidencial e estadual onde houver.
-- **Justificativa institucional:** além de garantir que na data do voto legislativo as missões de Bloco 3 já estejam delimitadas aos finalistas presidenciais, a autonomia temporal assegura que o debate parlamentar e programático da Câmara não seja ofuscado pela disputa majoritária presidencial. Eventuais diferenças de comparecimento entre Estados com e sem 2º turno estadual não alteram em nada as bancadas federativas $s_e$ dos Estados (conforme demonstrado no experimento `RT-22`).
+- **Justificativa institucional:** além de garantir que na data do voto legislativo as missões de Bloco 3 já estejam delimitadas aos finalistas presidenciais, a autonomia temporal assegura que o debate parlamentar e programático da Câmara não seja ofuscado pela disputa majoritária presidencial. Eventuais diferenças de comparecimento entre Estados com e sem 2º turno estadual não alteram em nada as bancadas federativas $$s_e$$ dos Estados (conforme demonstrado no experimento `RT-22`).
 
 ### 3.2 Campanha defasada e horário eleitoral (D-23 / RT-08)
 - A campanha eleitoral específica para Deputado Federal inicia-se **15 dias após** o início geral das campanhas (por volta de 1º de setembro) e transcorre de modo contínuo até a data fixa do 2º turno (fim de outubro).
@@ -96,21 +96,23 @@ Permanecem registradas como alternativas de calendário caso o legislador opte p
 ### 4.1 Ordem oficial dos votos na urna (D-15 / RT-04)
 Para contextualizar politicamente a escolha de missão e impedir que o cansaço de cabine penalize as UFs de menor comparecimento/escolaridade nos votos finais, a sequência oficial na urna passa a ser:
 
-$$\text{Presidente} \;\longrightarrow\; \text{Voto 4 (Missão, em 2 telas)} \;\longrightarrow\; \text{Voto 1 (Estado)} \;\longrightarrow\; \text{Voto 2 (Permanente)} \;\longrightarrow\; \text{Voto 3 (Permanente)}$$
+$$
+\text{Presidente} \;\longrightarrow\; \text{Voto 4 (Missão, em 2 telas)} \;\longrightarrow\; \text{Voto 1 (Estado)} \;\longrightarrow\; \text{Voto 2 (Permanente)} \;\longrightarrow\; \text{Voto 3 (Permanente)}
+$$
 
 | Ordem na urna | Voto | Natureza da escolha | Efeito principal |
 |---|---|---|---|
 | **1º (quando houver)** | Presidente | Executivo nacional | Contextualiza os programas e finalistas no momento do pleito. |
-| **2º (2 telas)** | **Voto 4** | **Missão Presidencial** (Tela 1: tema; Tela 2: candidato, legenda ou confiança neutra) | Dimensiona e preenche o Bloco 3; **branco/nulo na Tela 1** = protesto que encolhe $u_e$; **branco/nulo na Tela 2** = confiança temática neutra na coluna (não encolhe $u_e$). |
+| **2º (2 telas)** | **Voto 4** | **Missão Presidencial** (Tela 1: tema; Tela 2: candidato, legenda ou confiança neutra) | Dimensiona e preenche o Bloco 3; **branco/nulo na Tela 1** = protesto que encolhe $$u_e$$; **branco/nulo na Tela 2** = confiança temática neutra na coluna (não encolhe $$u_e$$). |
 | **3º** | **Voto 1** | **Coluna de Estado** (Bloco 1) | Define *quem* ocupa as 180 cadeiras fixas (60 por coluna) e sua origem estadual. |
 | **4º e 5º** | **Votos 2 e 3** | **Colunas Permanentes** (Bloco 2) | Definem o tamanho proporcional das 6 colunas (protegidas pelo piso de 20) e os eleitos. |
 
 **Funcionamento detalhado do Voto 4 em 2 telas (D-15 / RT-04):**
-1. **Tela 1 — Adesão ou Protesto Temático:** o eleitor escolhe uma das colunas de missão ativas para apoiar ou manifesta voto em branco/nulo de protesto contra o bloco. Apenas o branco/nulo nesta Tela 1 é contabilizado como não válido ($w_e^{prot}$) para encolher o teto estadual $u_e$.
+1. **Tela 1 — Adesão ou Protesto Temático:** o eleitor escolhe uma das colunas de missão ativas para apoiar ou manifesta voto em branco/nulo de protesto contra o bloco. Apenas o branco/nulo nesta Tela 1 é contabilizado como não válido ($$w_e^{prot}$$) para encolher o teto estadual $$u_e$$.
 2. **Tela 2 — Candidato, Legenda Partidária ou Confiança Neutra:** tendo selecionado uma missão na Tela 1 (sem escolha prévia de partido), o eleitor dispõe de três opções dentro do tema escolhido:
    - *(i) Número completo de candidato:* voto nominal direto;
    - *(ii) Legenda partidária (2 dígitos):* voto na legenda daquele partido dentro da coluna de missão escolhida (`votos_confianca_partido`);
-   - *(iii) Branco ou nulo na Tela 2:* opera como **voto de confiança temática neutro** (`votos_confianca_coluna`) — permanece 100% válido para o dimensionamento da coluna de missão nas Etapas 1–3 (não encolhe $u_e$) e, na apuração intracelular da Etapa 4, é **rateado proporcionalmente entre todos os partidos e candidatos daquela coluna** (neutro entre legendas).
+   - *(iii) Branco ou nulo na Tela 2:* opera como **voto de confiança temática neutro** (`votos_confianca_coluna`) — permanece 100% válido para o dimensionamento da coluna de missão nas Etapas 1–3 (não encolhe $$u_e$$) e, na apuração intracelular da Etapa 4, é **rateado proporcionalmente entre todos os partidos e candidatos daquela coluna** (neutro entre legendas).
 
 ### 4.2 Numeração padronizada e ergonomia de cabine (RT-07 / RT-21 / D-12)
 - **Prefixo identificador por coluna (RT-07):** a numeração de campanha dos candidatos adota prefixo padronizado que identifica o bloco e a coluna temática. A urna eletrônica exibe validação e alerta em tela caso o eleitor digite prefixo de coluna distinta da tela ativa antes de confirmar, evitando votos nulos involuntários. Trata-se de matéria técnica delegada à Lei Complementar e às resoluções do TSE.
@@ -118,7 +120,7 @@ $$\text{Presidente} \;\longrightarrow\; \text{Voto 4 (Missão, em 2 telas)} \;\l
 
 ### 4.3 Eleitores no exterior (Zona ZZ) e em trânsito interestadual (D-22 / RT-29)
 - Eleitores habilitados na Zona Eleitoral do Exterior (ZZ) ou votando em trânsito fora de sua UF de domicílio eleitoral participam da eleição legislativa por meio de **voto em legenda temática pura** (escolhem diretamente uma coluna temática sem indicação nominal estadual).
-- Esses sufrágios integram a soma nacional $V_c$ da respectiva coluna, influenciando o dimensionamento nacional dos temas sem alterar as cotas federativas rígidas dos Estados ($s_e$). A viabilidade constitucional da medida foi validada em parecer jurídico específico do projeto (RT-29).
+- Esses sufrágios integram a soma nacional $$V_c$$ da respectiva coluna, influenciando o dimensionamento nacional dos temas sem alterar as cotas federativas rígidas dos Estados ($$s_e$$). A viabilidade constitucional da medida foi validada em parecer jurídico específico do projeto (RT-29).
 
 ---
 
@@ -126,16 +128,16 @@ $$\text{Presidente} \;\longrightarrow\; \text{Voto 4 (Missão, em 2 telas)} \;\l
 
 > A formalização integral e as equações estão em [SPEC-002-tecnico.md](SPEC-002-tecnico.md).
 
-1. **Tamanho dos blocos:** o Bloco 1 tem **180 cadeiras fixas** (60 por coluna). O Bloco 3 recebe $H_3 = \min(U, [\![H_3^{prop}]\!])$, limitado ao menor valor entre sua proporção nos votos e a soma nacional $U = \sum_e u_e$ dos tetos estaduais encolhidos na Tela 1 (teto nominal máximo de 91). O Bloco 2 recebe o saldo restante ($H_2 = 333 - H_3$).
-2. **Tamanho nacional de cada coluna:** após fixados $H_3$ e $H_2$, aplicam-se distribuições separadas por **Sainte-Laguë** sobre $V_c$ (já somados os votos do exterior e trânsito): primeiro $H_3$ é repartido entre as colunas de missão ativas ($C_3$); em seguida, $H_2$ é repartido exclusivamente entre as 6 colunas permanentes ($C_2$), aplicando-se o piso protetor de 20 com reajuste restrito às demais colunas permanentes do Bloco 2 (D-09, D-10).
+1. **Tamanho dos blocos:** o Bloco 1 tem **180 cadeiras fixas** (60 por coluna). O Bloco 3 recebe $$H_3 = \min(U, [\![H_3^{prop}]\!])$$, limitado ao menor valor entre sua proporção nos votos e a soma nacional $$U = \sum_e u_e$$ dos tetos estaduais encolhidos na Tela 1 (teto nominal máximo de 91). O Bloco 2 recebe o saldo restante ($$H_2 = 333 - H_3$$).
+2. **Tamanho nacional de cada coluna:** após fixados $$H_3$$ e $$H_2$$, aplicam-se distribuições separadas por **Sainte-Laguë** sobre $$V_c$$ (já somados os votos do exterior e trânsito): primeiro $$H_3$$ é repartido entre as colunas de missão ativas ($$C_3$$); em seguida, $$H_2$$ é repartido exclusivamente entre as 6 colunas permanentes ($$C_2$$), aplicando-se o piso protetor de 20 com reajuste restrito às demais colunas permanentes do Bloco 2 (D-09, D-10).
 3. **Alocação federativa biproporcional e contingência (D-11 / RT-09):**
-   - Primeiro, as cadeiras do Bloco 3 são distribuídas na matriz $(\text{UF} \times C_3)$ sob a restrição superior $u_e$ de cada UF (via formulação de coluna de folga de Gaffke–Pukelsheim);
-   - Em seguida, as cadeiras restantes por UF ($s_e - m_e$) e as colunas de Bloco 1 e Bloco 2 são fechadas simultaneamente por **alocação biproporcional de Balinski–Demange** (escalonamento TIES seguido de refinamento exato por caminho aumentante).
-   - **Contingência de inviabilidade (RT-09):** aplica-se regularização lexicográfica ($\epsilon = 10^{-9}$) e otimização discreta garantindo que nenhuma célula com zero votos receba mandato, salvo impossibilidade matemática absoluta de fechar as margens constitucionais de outro modo.
+   - Primeiro, as cadeiras do Bloco 3 são distribuídas na matriz $$(\text{UF} \times C_3)$$ sob a restrição superior $$u_e$$ de cada UF (via formulação de coluna de folga de Gaffke–Pukelsheim);
+   - Em seguida, as cadeiras restantes por UF ($$s_e - m_e$$) e as colunas de Bloco 1 e Bloco 2 são fechadas simultaneamente por **alocação biproporcional de Balinski–Demange** (escalonamento TIES seguido de refinamento exato por caminho aumentante).
+   - **Contingência de inviabilidade (RT-09):** aplica-se regularização lexicográfica ($$\epsilon = 10^{-9}$$) e otimização discreta garantindo que nenhuma célula com zero votos receba mandato, salvo impossibilidade matemática absoluta de fechar as margens constitucionais de outro modo.
    - Estados sem cadeiras em uma coluna específica configuram **preferência federativa legítima** (D-06).
-4. **Preenchimento individual nas células (D-12 / RT-03 / RT-16 / D-15):** dentro de cada par $(\text{UF} \times \text{Coluna})$, nos Votos 1, 2 e 3 emprega-se o **STV enxuto** por cota de Droop — computando a escolha obrigatória e, quando informada pelo eleitor, a **2ª opção estritamente opcional** para redistribuição de excedentes e eliminados; na ausência de 2ª opção declarada, a transferência ocorre automaticamente para correligionários do **mesmo partido na mesma célula**. Nas colunas de missão (Voto 4), eventuais votos de legenda de 2 dígitos somam ao respectivo partido no tema e votos em branco/nulo neutros da Tela 2 são rateados proporcionalmente dentro daquela coluna de missão. Em caso de empate individual na célula, prevalece a maior votação nominal direta de 1ª preferência e, persistindo, o critério legal de idade (RT-02). A modelagem detalhada de cotas, piso individual e exaustão de chapas permanece em `Q-08` para o PLP.
+4. **Preenchimento individual nas células (D-12 / RT-03 / RT-16 / D-15):** dentro de cada par $$(\text{UF} \times \text{Coluna})$$, nos Votos 1, 2 e 3 emprega-se o **STV enxuto** por cota de Droop — computando a escolha obrigatória e, quando informada pelo eleitor, a **2ª opção estritamente opcional** para redistribuição de excedentes e eliminados; na ausência de 2ª opção declarada, a transferência ocorre automaticamente para correligionários do **mesmo partido na mesma célula**. Nas colunas de missão (Voto 4), eventuais votos de legenda de 2 dígitos somam ao respectivo partido no tema e votos em branco/nulo neutros da Tela 2 são rateados proporcionalmente dentro daquela coluna de missão. Em caso de empate individual na célula, prevalece a maior votação nominal direta de 1ª preferência e, persistindo, o critério legal de idade (RT-02). A modelagem detalhada de cotas, piso individual e exaustão de chapas permanece em `Q-08` para o PLP.
 5. **Suplência temática regionalizada (D-20 / RT-11):** na vacância de mandato, observa-se ordem sucessória estrita em dois níveis que concilia a titularidade partidária (ADI 5.081, a verificar na fonte primária na fase jurídica) com a integridade técnica da coluna:
-   - **1ª prioridade:** suplente do **mesmo partido na mesma célula** $(\text{UF} \times \text{Coluna})$;
+   - **1ª prioridade:** suplente do **mesmo partido na mesma célula** $$(\text{UF} \times \text{Coluna})$$;
    - **2ª prioridade (caso esgotada a célula):** suplente mais votado do **mesmo partido na mesma coluna temática em outra UF da mesma macrorregião geográfica oficial do IBGE**.
 
 ---
@@ -194,7 +196,7 @@ $$\text{Presidente} \;\longrightarrow\; \text{Voto 4 (Missão, em 2 telas)} \;\l
 |---|---|---|---|
 | `Q-01` | Temas do finalista derrotado no 2º turno | **Resolvida** | Temas de ambos os finalistas ativos (3 a 6 colunas), repartidos proporcionalmente (`D-17` / `RT-02`). |
 | `Q-02` | Destino de candidatos inscritos em tema de candidato eliminado no 1º turno | **Em aberto (PLP)** | A disciplinar em Lei Complementar (opções: transferência para legenda/outro tema de missão ou perda de objeto da candidatura vinculada a tema eliminado). |
-| `Q-03` | Limiar do veto setorial com base na Assembleia inteira | **Resolvida** | Quórum escalonado sobre a Assembleia com direito a voto (`D-19`): 40% a menos de 75% $\to$ Maioria Absoluta (257); $\ge 75\%$ $\to$ 3/5 (308) (`D-05` / `RT-13`). |
+| `Q-03` | Limiar do veto setorial com base na Assembleia inteira | **Resolvida** | Quórum escalonado sobre a Assembleia com direito a voto (`D-19`): 40% a menos de 75% $$\to$$ Maioria Absoluta (257); $$\ge 75\%$$ $$\to$$ 3/5 (308) (`D-05` / `RT-13`). |
 | `Q-04` | Quantidade exata de generalistas sorteados por Assembleia de Projeto | **Em aberto (Regimento Interno)** | Parâmetro e procedimento de sorteio a definir no Regimento Interno da Câmara (número fixo ou fração da coluna especialista). |
 | `Q-05` | Cumulação dos Votos 2 e 3 na mesma coluna ou candidato | **Parametrizada / Em aberto (PLP)** | Simulador `RT-19` provou que, mesmo sob proibição e 500 mil votos de "enterro", o ganho marginal é de apenas +1 cadeira; definição final fica para o PLP. |
 | `Q-06` | Substituição do STF no pedido de expansão da Assembleia | **Parcialmente resolvida** | STF **retirado em definitivo** (`D-04` / `RT-06`); Executivo e órgãos internos da Câmara são legitimados fixos, restando definir no PLP eventual inclusão da PGR ou da AGU. |
@@ -214,7 +216,7 @@ $$\text{Presidente} \;\longrightarrow\; \text{Voto 4 (Missão, em 2 telas)} \;\l
 | Instrumento / Dispositivo | Conteúdo previsto para redação legislativa |
 |---|---|
 | **CF/88 — Art. 45** | Instituição da Representação Temática Proporcional (RTP) na Câmara dos Deputados em 3 blocos, garantia das bancadas federativas estaduais (8 a 70 / 513), mandato temático exclusivo, teto estadual de missão de 20% com redução por protesto na Tela 1 e princípio habilitador da participação do eleitorado no exterior/trânsito por legenda temática. |
-| **CF/88 — Art. 58** | Substituição da proporcionalidade partidária convencional nas comissões temáticas pela lotação originária por coluna, Assembleias de Projeto com generalistas sorteados, competência de despacho da Tríade Generalista e regra do **Veto Setorial Escalonado** (40% a <75% / $\ge 75\%$). |
+| **CF/88 — Art. 58** | Substituição da proporcionalidade partidária convencional nas comissões temáticas pela lotação originária por coluna, Assembleias de Projeto com generalistas sorteados, competência de despacho da Tríade Generalista e regra do **Veto Setorial Escalonado** (40% a <75% / $$\ge 75\%$$). |
 | **CF/88 — Art. 77** | Vinculação incondicional da eleição da Câmara dos Deputados à data fixa do 2º turno presidencial (mesmo em caso de definição presidencial no 1º turno) e marco do calendário de campanha defasada. |
 | **CF/88 — Art. 166** | Composição da representação da Câmara na CMO pelo **Colegiado Orçamentário** (Coluna 1 + Presidentes das demais colunas ativas) e exclusão expressa do veto setorial sobre a LOA e matérias orçamentárias mistas. |
 | **ADCT** | Regras de transição e vigência observando o princípio da anualidade eleitoral (Art. 16 da CF/88). |
